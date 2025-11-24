@@ -1,3 +1,0 @@
-#!/bin/bash
-
-./llama.cpp/build/bin/llama-server --model models/DeepSeek-V2-Lite-Chat-Q8_0.gguf --port 8080 --ctx-size 4096 --gpu-layers 999
