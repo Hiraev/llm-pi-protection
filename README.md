@@ -1,5 +1,15 @@
 # Моделирование и предотвращение атак на искусственный интеллект (adversarial attacks)
 
+### Запуск проекта
+
+Инициализация python окружения
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
 ### Базовые LLM модели
 
 Модели скачиваем в папку models
